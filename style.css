@@ -1,0 +1,18 @@
+body {
+    background-color: aquamarine;
+    font-family: 'Black', sans-serif;
+    display: list-item;
+    justify-content: center;
+    padding: 80px;
+}
+#KROMA LLC{
+    font-weight: bold;
+    color:brown
+}
+p{
+    color: blueviolet;
+}
+h4.section-heading{
+    color: red;
+    margin-bottom: 20px;
+}
